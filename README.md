@@ -7,7 +7,8 @@
 ![Year](https://img.shields.io/badge/Data-2023-lightgrey)
 ![Focus](https://img.shields.io/badge/Focus-Charts%20%7C%20Formulas%20%7C%20Data%20Validation-orange)
 
-https://github.com/user-attachments/assets/11f40396-6538-48a5-8f11-814caf565cfb
+<img width="1280" height="585" alt="ScreenRecording2026-11-01113551-ezgif com-video-to-gif-converter (1)" src="https://github.com/user-attachments/assets/598ab826-943c-472e-99f8-afd94a868393" />
+
 
 ---
 
